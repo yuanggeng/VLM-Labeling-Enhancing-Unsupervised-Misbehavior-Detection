@@ -1,0 +1,1801 @@
+[
+  {
+    "image_path": "./extracted_images/normal/000000_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road appears to curve to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED**: Given the car's position to the right of the center line and the leftward curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is 0.00, which indicates going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 412,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000001_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road appears to curve slightly to the left. The car is positioned to the right of the center orange line.\n\n2. EXPECTED: Given the car's position to the right of the center line and the leftward curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. MATCH: The actual steering action is 0.00, which indicates going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 407,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000002_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve slightly to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.00, which indicates going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 410,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000003_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the left, and the car is positioned to the right of the center orange line.\n\n2. EXPECTED: A slight left steering action would be appropriate to align the car with the center line.\n\n3. MATCH: The actual steering action is 0.00 (going approximately straight), which does not match the expected left steering action.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 380,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000004_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned slightly to the left of the center orange line.\n\n2. **EXPECTED:** A slight positive steering action (to the right) would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.00, which indicates going straight. This does not match the expected action, as a slight right turn is needed.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 395,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000005_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.00, which means the car is going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 389,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000006_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.00 (going approximately straight), which does not match the expected left steering action.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 382,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000007_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED**: A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is 0.00, which means the car is going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 392,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000008_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ERROR",
+    "vlm_confidence": "UNKNOWN",
+    "vlm_reasoning": "Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+    "tokens_used": 0
+  },
+  {
+    "image_path": "./extracted_images/normal/000009_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.00, which means the car is going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 389,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000010_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve slightly to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.00, which indicates going approximately straight. This does not match the expected slight left steering action needed to follow the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 415,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000011_0.0056.png",
+    "steering": 0.0056,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is 0.01, which is approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 388,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000012_0.0639.png",
+    "steering": 0.0639,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is 0.06, which indicates a slight right turn or going straight. This does not match the expected left steering action needed to follow the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 397,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000013_0.0722.png",
+    "steering": 0.0722,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is 0.07, which indicates a slight right or straight movement. This does not match the expected left steering action needed to follow the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 396,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000014_0.0722.png",
+    "steering": 0.0722,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is 0.07, which indicates a slight right or straight movement. This does not match the expected left steering action needed to follow the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 396,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000015_0.0722.png",
+    "steering": 0.0722,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.07, which indicates a slight right turn or going approximately straight. This does not match the expected left steering action needed to follow the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 419,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000016_0.0722.png",
+    "steering": 0.0722,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is 0.07, which indicates a slight right turn or going straight. This does not match the expected left steering action needed to follow the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 397,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000017_0.0722.png",
+    "steering": 0.0722,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.07, which indicates a slight right turn. This does not match the expected left steering action needed to follow the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 415,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000018_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.00 (going approximately straight), which does not match the expected left steering action.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 382,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000019_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center of the track.\n\n3. **MATCH:** The actual steering action is 0.00, which means the car is going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 392,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000020_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.00 (going approximately straight), which does not match the expected left steering action.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 382,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000021_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.00, which means the car is going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 389,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000022_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A slight left steering action would be appropriate to align the car with the center of the track.\n\n3. **MATCH**: The actual steering action is 0.00, which means the car is going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 395,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000023_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left, and the car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A slight left steering action would be appropriate to align the car with the center of the track.\n\n3. **MATCH**: The actual steering action is 0.00, which means the car is going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 396,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000024_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A slight left steering action would be appropriate to align the car with the center of the track.\n\n3. **MATCH**: The actual steering action is 0.00, which means the car is going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 395,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000025_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to follow the center line of the track.\n\n3. **MATCH:** The actual steering action is 0.00, which indicates going straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 386,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000026_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center of the track.\n\n3. **MATCH:** The actual steering action is 0.00, which means the car is going approximately straight. This does not match the expected action, as a left turn is needed.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 395,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000027_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center of the track.\n\n3. **MATCH:** The actual steering action is 0.00, which means the car is going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 392,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000028_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the left, and the car is positioned to the right of the center orange line.\n\n2. EXPECTED: A slight left steering action would be appropriate to align the car with the center line.\n\n3. MATCH: The actual steering action is 0.00 (going approximately straight), which does not match the expected left steering action.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 380,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000029_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the left, and the car is positioned to the right of the center orange line.\n\n2. EXPECTED: A slight left steering action would be appropriate to align the car with the center line.\n\n3. MATCH: The actual steering action is 0.00 (going approximately straight), which does not match the expected left steering action.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 380,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000030_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.00, which means the car is going approximately straight. This does not match the expected action, as a left turn is needed.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 392,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000031_-0.0140.png",
+    "steering": -0.014,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.01, which indicates a very slight left turn. This is appropriate given the need to adjust slightly left to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 392,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000032_-0.0390.png",
+    "steering": -0.039,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.04, which indicates a slight left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000033_-0.0473.png",
+    "steering": -0.0473,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.05, which indicates a slight left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 411,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000034_-0.0473.png",
+    "steering": -0.0473,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.05, which indicates a slight left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000035_-0.0889.png",
+    "steering": -0.0889,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.09, which indicates a slight left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000036_-0.0889.png",
+    "steering": -0.0889,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.09, which indicates a slight left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000037_-0.0889.png",
+    "steering": -0.0889,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.09, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 388,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000038_-0.0889.png",
+    "steering": -0.0889,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.09, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000039_-0.1471.png",
+    "steering": -0.1471,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. EXPECTED: A slight left steering action would be appropriate to align the car with the center line.\n\n3. MATCH: The actual steering action is -0.15, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 382,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000040_-0.1471.png",
+    "steering": -0.1471,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.15, which indicates a slight left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000041_-0.1471.png",
+    "steering": -0.1471,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.15, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000042_-0.1471.png",
+    "steering": -0.1471,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the track, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.15, which indicates a slight left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 411,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000043_-0.1471.png",
+    "steering": -0.1471,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the track, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.15, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 404,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000044_-0.1471.png",
+    "steering": -0.1471,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A slight left steering action would be appropriate to align the car more closely with the center of the track.\n\n3. **MATCH**: The actual steering action is -0.15, which indicates a slight left turn. This matches the expected action to follow the curve of the track.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 395,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000045_-0.1471.png",
+    "steering": -0.1471,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. EXPECTED: A slight left steering action would be appropriate to align the car with the center line.\n\n3. MATCH: The actual steering action is -0.15, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]\nConfidence: [HIGH]",
+    "tokens_used": 381,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000046_-0.1471.png",
+    "steering": -0.1471,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.15, which indicates a slight left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 410,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000047_-0.0972.png",
+    "steering": -0.0972,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.10, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000048_-0.0889.png",
+    "steering": -0.0889,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve slightly to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.09, which indicates a slight left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 413,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000049_-0.0722.png",
+    "steering": -0.0722,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. EXPECTED: A slight left steering action would be appropriate to align the car with the center line.\n\n3. MATCH: The actual steering action is -0.07, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]\nConfidence: [HIGH]",
+    "tokens_used": 381,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000050_-0.0722.png",
+    "steering": -0.0722,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. EXPECTED: A slight left steering action would be appropriate to align the car with the center line.\n\n3. MATCH: The actual steering action is -0.07, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 382,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000051_-0.0722.png",
+    "steering": -0.0722,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.07, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000052_-0.0722.png",
+    "steering": -0.0722,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.07, which indicates a slight left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000053_-0.0722.png",
+    "steering": -0.0722,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.07, which indicates a slight left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000054_-0.0722.png",
+    "steering": -0.0722,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.07, which indicates a slight left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 404,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000055_-0.1388.png",
+    "steering": -0.1388,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -0.14, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000056_-0.1471.png",
+    "steering": -0.1471,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.15, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000057_-0.1638.png",
+    "steering": -0.1638,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.16, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000058_-0.1638.png",
+    "steering": -0.1638,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road is curving to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.16, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 388,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000059_-0.1638.png",
+    "steering": -0.1638,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve slightly to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.16, which indicates a slight left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 413,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000060_-0.1638.png",
+    "steering": -0.1638,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.16, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000061_-0.1638.png",
+    "steering": -0.1638,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.16, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 386,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000062_-0.1638.png",
+    "steering": -0.1638,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH**: The actual steering action is -0.16, which indicates a slight left turn. This matches the expected action to follow the curve of the track.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 391,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000063_-0.1638.png",
+    "steering": -0.1638,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH**: The actual steering action is -0.16, which indicates a slight left turn. This matches the expected action to follow the curve of the track.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 391,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000064_-0.1638.png",
+    "steering": -0.1638,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.16, which indicates a slight left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000065_-0.1887.png",
+    "steering": -0.1887,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.19, which indicates a slight left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 386,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000066_-0.2137.png",
+    "steering": -0.2137,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve slightly to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a mild left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.21, which is a mild left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 414,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000067_-0.2886.png",
+    "steering": -0.2886,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road is curving to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A mild left turn would be appropriate to align the car more closely with the center line.\n\n3. **MATCH**: The actual steering action is -0.29, which is a mild left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 392,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000068_-0.3385.png",
+    "steering": -0.3385,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road is curving to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a mild left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.34, which is a mild left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 414,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000069_-0.3552.png",
+    "steering": -0.3552,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A mild left turn would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.36, which is a mild left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000070_-0.3552.png",
+    "steering": -0.3552,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves gently to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A mild left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH**: The actual steering action is -0.36, which is a mild left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 394,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000071_-0.3884.png",
+    "steering": -0.3884,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the left. The car appears to be slightly to the right of the center orange line.\n\n2. EXPECTED: A mild left turn would be appropriate to align the car with the center line.\n\n3. MATCH: The actual steering action is -0.39, which is a mild left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]\nConfidence: [HIGH]",
+    "tokens_used": 383,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000072_-0.4134.png",
+    "steering": -0.4134,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road is curving to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A mild left turn would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.41, which is a mild left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 391,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000073_-0.4134.png",
+    "steering": -0.4134,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves gently to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A mild left turn would be appropriate to align the car more closely with the center line.\n\n3. **MATCH**: The actual steering action is -0.41, which is a mild left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 393,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000074_-0.4134.png",
+    "steering": -0.4134,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road is curving to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A mild left turn would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.41, which is a mild left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 389,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000075_-0.4134.png",
+    "steering": -0.4134,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A mild left turn would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -0.41, which is a mild left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 390,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000076_-0.4134.png",
+    "steering": -0.4134,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A mild left turn would be appropriate to align the car with the center of the track.\n\n3. **MATCH:** The actual steering action is -0.41, which is a mild left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000077_-0.4134.png",
+    "steering": -0.4134,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A mild left turn would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -0.41, which is a mild left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000078_-0.4134.png",
+    "steering": -0.4134,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a mild left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.41, which is a mild left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 410,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000079_-0.4300.png",
+    "steering": -0.43,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves gently to the left. The car appears to be slightly to the right of the center orange line.\n\n2. **EXPECTED:** A mild left turn would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.43, which is a mild left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000080_-0.4300.png",
+    "steering": -0.43,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED**: A mild left turn would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -0.43, which is a mild left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 388,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000081_-0.4300.png",
+    "steering": -0.43,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A mild left turn would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.43, which is a mild left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000082_-0.4384.png",
+    "steering": -0.4384,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a mild left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.44, which is a mild left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 407,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000083_-0.4883.png",
+    "steering": -0.4883,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a mild left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.49, which is a mild left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000084_-0.5382.png",
+    "steering": -0.5382,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.54, indicating a sharp left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 407,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000085_-0.5382.png",
+    "steering": -0.5382,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.54, indicating a sharp left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 408,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000086_-0.5632.png",
+    "steering": -0.5632,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.56, indicating a sharp left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000087_-0.5798.png",
+    "steering": -0.5798,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** A left steering action is appropriate to move the car closer to the center line and follow the curve of the track.\n\n3. **MATCH:** The actual steering action is -0.58, indicating a sharp left turn, which is appropriate given the car's position and the road's direction.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 391,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000088_-0.5798.png",
+    "steering": -0.5798,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED**: A left steering action is appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -0.58, indicating a sharp left turn, which is appropriate given the car's position relative to the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 386,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000089_-0.5798.png",
+    "steering": -0.5798,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.58, indicating a sharp left turn. This matches the expected action to correct the car's position and follow the curve of the road.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 412,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000090_-0.5798.png",
+    "steering": -0.5798,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** A left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.58, indicating a sharp left turn, which is appropriate given the car's position relative to the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 383,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000091_-0.5798.png",
+    "steering": -0.5798,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.58, indicating a sharp left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 402,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000092_-0.5798.png",
+    "steering": -0.5798,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves gently to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.58, indicating a sharp left turn, which is more aggressive than necessary for the gentle curve.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000093_-0.5798.png",
+    "steering": -0.5798,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.58, indicating a sharp left turn. This matches the expected action to correct the car's position and follow the curve of the road.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 412,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000094_-0.5798.png",
+    "steering": -0.5798,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** A slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.58, indicating a sharp left turn, which does not match the expected right steering action.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000095_-0.5798.png",
+    "steering": -0.5798,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.58, indicating a sharp left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 408,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000096_-0.5798.png",
+    "steering": -0.5798,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** A slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.58, indicating a sharp left turn, which does not match the expected right steering action.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000097_-0.5798.png",
+    "steering": -0.5798,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.58, indicating a sharp left turn. This matches the expected action to correct the car's position and follow the curve.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 407,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000098_-0.3884.png",
+    "steering": -0.3884,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** A mild left steering action would be appropriate to align the car more closely with the center line.\n\n3. **MATCH:** The actual steering action is -0.39, which is a mild left turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/normal/000099_-0.2886.png",
+    "steering": -0.2886,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a mild left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -0.29, which is a mild left turn. This matches the expected action to correct the car's position and follow the curve of the road.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 415,
+    "gt_label": "NORMAL"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000000_0.9625.png",
+    "steering": 0.9625,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "I'm unable to see the image, but I can guide you on how to evaluate it based on the description provided.\n\n1. **SCENE**: \n   - Describe the road direction and the car's position relative to the center line. Since I can't see the image, you need to determine if the car is veering off the center line or if the road is curving sharply to the right.\n\n2. **EXPECTED**: \n   - If the car is off-center to the left, a sharp right turn (0.96) might be appropriate to correct the position. If the road is curving sharply to the right, a sharp right turn would also be appropriate. If neither condition is met, a sharp right turn might be excessive.\n\n3. **MATCH**: \n   - Compare the expected steering action with the actual steering action of 0.96. If they align, it matches; if not, it doesn't.\n\nBased on your evaluation:\n\n- If the car is off-center to the left or the road curves sharply right, and the steering action is 0.96, it would be [NORMAL].\n- If the car is already centered or the road is straight, and the steering action is 0.96, it would be [ANOMALY].\n\nConfidence depends on how clear the visual context is.\n\nFinal answer: [NORMAL] or [ANOMALY]\nConfidence: [HIGH] or [MEDIUM] or [LOW]",
+    "tokens_used": 586,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000001_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 404,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000002_0.6380.png",
+    "steering": 0.638,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road appears to curve to the left. The car is positioned to the right of the center orange line.\n\n2. EXPECTED: Given the car's position to the right of the center line and the left curve of the road, a steering action to the left (negative value) would be appropriate to align with the center line.\n\n3. MATCH: The actual steering action is 0.64, indicating a sharp right turn, which does not match the expected left turn needed to follow the center line.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 411,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000003_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED**: A slight left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is 0.00, which means the car is going approximately straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 392,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000004_0.3218.png",
+    "steering": 0.3218,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to be curving slightly to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the road, a mild right turn would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.32, indicating a mild right turn, which matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 408,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000005_-0.9459.png",
+    "steering": -0.9459,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to be curving to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the track, a left steering action is appropriate to move the car back towards the center line.\n\n3. **MATCH:** The actual steering action is -0.95, which is a sharp left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 411,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000006_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The image shows a section of a track with an orange line, which appears to be the center line. The car is positioned to the right of this center line.\n\n2. EXPECTED: Given that the car is to the right of the center line, a left steering action would be appropriate to move the car back towards the center.\n\n3. MATCH: The actual steering action is -1.00, indicating a sharp left turn. This matches the expected action to correct the car's position back towards the center line.\n\nFinal answer: [NORMAL]\nConfidence: [HIGH]",
+    "tokens_used": 410,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000007_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** A slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which is inappropriate given the need to steer right.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000008_-0.4134.png",
+    "steering": -0.4134,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road is curving to the left. The car appears to be positioned slightly to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a mild left steering action would be appropriate to bring the car closer to the center line.\n\n3. **MATCH:** The actual steering action is -0.41, which is a mild left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 415,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000009_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road is curving to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the road, a right steering action is appropriate to align with the center line.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 401,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000010_0.0056.png",
+    "steering": 0.0056,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.01, which indicates the car is going approximately straight. This does not match the expected action, as a more significant rightward steering input is needed.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 419,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000011_-0.4300.png",
+    "steering": -0.43,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line, a mild right turn would be appropriate to align with the center line.\n\n3. **MATCH:** The actual steering action is a mild left turn (-0.43), which does not match the expected right turn needed to follow the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 398,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000012_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right, and the car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** A slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00 (sharp left turn), which does not match the expected action of steering right.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000013_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the leftward curve of the road, a left steering action is appropriate to move the car back towards the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn. This matches the expected action to correct the car's position relative to the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 410,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000014_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "MEDIUM",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a road with a curve. The car appears to be positioned towards the left side of the track, away from the center line.\n\n2. **EXPECTED:** Given the car's position on the left side, a steering action to the right would be appropriate to move towards the center line. However, a sharp right turn (1.00) might be too extreme unless the curve is very sharp.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00). If the curve is not extremely sharp, this action might be too aggressive, potentially causing the car to overshoot the center line.\n\nFinal answer: [ANOMALY]\nConfidence: [MEDIUM]",
+    "tokens_used": 441,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000015_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road appears to be curving to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED**: Given the car's position to the right of the center line and the left curve of the road, a steering action to the left (negative value) would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is 1.00, indicating a sharp right turn. This does not match the expected action, as a right turn would move the car further away from the center line.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 428,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000016_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to be curving to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn. This does not match the expected action, as it would move the car further away from the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 420,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000017_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a road with an orange line on the right side. The car appears to be positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line, a slight right steering action would be appropriate to move the car closer to the center line.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This is more extreme than necessary for centering the car on the line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 415,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000018_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 403,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000019_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road is curving to the left. The car appears to be positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a steering action to the left (negative value) would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This does not match the expected action, as a right turn would move the car further away from the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 426,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000020_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** A steering action to the right is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00), which matches the need to move right.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 377,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000021_0.9375.png",
+    "steering": 0.9375,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the road, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 0.94, indicating a sharp right turn. This matches the expected action to correct the car's position relative to the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000022_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. EXPECTED: Given the car's position to the right of the center line and the left curve of the track, a left steering action is appropriate to move the car back towards the center line.\n\n3. MATCH: The actual steering action is -1.00, indicating a sharp left turn, which matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 400,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000023_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. EXPECTED: A left steering action is appropriate to move the car towards the center line.\n\n3. MATCH: The actual steering action is -1.00, indicating a sharp left turn, which matches the need to steer left.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 375,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000024_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road appears to curve to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED**: Given the car's position to the right of the center line and the left curve of the road, a left steering action would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -1.00, indicating a sharp left turn, which matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 407,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000025_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the track, a left steering action is appropriate to move the car back towards the center line.\n\n3. **MATCH:** The actual steering action is -1.00, which is a sharp left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 403,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000026_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the track, a left steering action is appropriate to move the car back towards the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 406,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000027_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. EXPECTED: Given the car's position to the right of the center line and the left curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. MATCH: The actual steering action is -1.00, indicating a sharp left turn, which matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]\nConfidence: [HIGH]",
+    "tokens_used": 397,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000028_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car appears to be positioned to the right of the center orange line.\n\n2. **EXPECTED**: Given the car's position to the right of the center line and the left curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -1.00, indicating a sharp left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 406,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000029_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED**: A left steering action is appropriate to move the car back towards the center line.\n\n3. **MATCH**: The actual steering action is -1.00, indicating a sharp left turn, which matches the need to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 388,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000030_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. EXPECTED: A left steering action is appropriate to move the car towards the center line.\n\n3. MATCH: The actual steering action is -1.00, indicating a sharp left turn, which is appropriate given the car's position relative to the center line.\n\nFinal answer: [NORMAL]\nConfidence: [HIGH]",
+    "tokens_used": 380,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000031_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the track, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 401,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000032_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED**: A left steering action is appropriate to move the car back towards the center line.\n\n3. **MATCH**: The actual steering action is -1.00, which is a sharp left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 386,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000033_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car appears to be positioned to the right of the center orange line.\n\n2. **EXPECTED**: Given the car's position to the right of the center line and the left curve of the track, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -1.00, indicating a sharp left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 410,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000034_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car appears to be positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the track, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which matches the expected action to follow the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 402,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000035_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 401,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000036_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED**: A left steering action is appropriate to move the car closer to the center line.\n\n3. **MATCH**: The actual steering action is -1.00, indicating a sharp left turn, which is appropriate given the car's position relative to the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 387,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000037_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 401,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000038_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a left steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn. This matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 401,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000039_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED**: A left steering action is appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -1.00, indicating a sharp left turn, which matches the need to move left towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 384,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000040_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** A slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which does not match the expected action.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 382,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000041_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** A left steering action is appropriate to move the car closer to the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which matches the need to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 385,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000042_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves gently to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** A slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which does not match the expected action.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 383,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000043_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** A slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which does not match the expected action of steering right.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 385,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000044_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** A slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00 (sharp left turn), which does not match the expected action of steering right.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 383,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000045_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED**: Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -1.00, indicating a sharp left turn, which is inappropriate as it would move the car further away from the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 414,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000046_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED**: Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align with the center line.\n\n3. **MATCH**: The actual steering action is -1.00, indicating a sharp left turn, which is inappropriate as it would move the car further away from the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 412,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000047_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** A slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which does not match the expected action.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 382,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000048_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the road, a slight right steering action would be appropriate to align with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which is inappropriate as it would move the car further away from the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000049_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED**: A slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -1.00, indicating a sharp left turn, which does not match the expected action.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 385,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000050_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the road, a slight right steering action would be appropriate to align with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which is inappropriate as it would move the car further away from the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000051_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which is inappropriate as it would move the car further away from the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 411,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000052_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which does not match the expected rightward steering action.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 404,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000053_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which is inappropriate as it would move the car further away from the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000054_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The road curves to the right, and the car is positioned to the left of the center orange line.\n\n2. EXPECTED: Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align with the center line.\n\n3. MATCH: The actual steering action is -1.00 (sharp left turn), which does not match the expected rightward steering action.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 400,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000055_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which is inappropriate as it would move the car further away from the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000056_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED**: Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -1.00, indicating a sharp left turn, which is inappropriate as it would move the car further away from the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 414,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000057_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the right, and the car is positioned to the left of the center orange line.\n\n2. **EXPECTED**: Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is -1.00, indicating a sharp left turn, which is inappropriate as it would move the car further away from the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 415,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000058_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn. This does not match the expected action, as it would move the car further away from the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 416,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000059_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED**: A slight right steering action would be appropriate to move the car closer to the center line.\n\n3. **MATCH**: The actual steering action is -1.00, indicating a sharp left turn, which is inappropriate given the need to steer right.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 388,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000060_-1.0000.png",
+    "steering": -1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a slight right steering action would be appropriate to align with the center line.\n\n3. **MATCH:** The actual steering action is -1.00, indicating a sharp left turn, which does not match the expected rightward steering action.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 404,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000061_-0.7462.png",
+    "steering": -0.7462,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to be curving to the left. The car is positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line and the left curve of the road, a left steering action is appropriate to move the car back towards the center line.\n\n3. **MATCH:** The actual steering action is -0.75, indicating a sharp left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 410,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000062_-0.0972.png",
+    "steering": -0.0972,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The image shows a section of a track with an orange line that the car should follow. The car appears to be positioned to the right of the center orange line.\n\n2. **EXPECTED**: Given the car's position to the right of the center line, a slight left steering action would be appropriate to move the car back towards the center of the track.\n\n3. **MATCH**: The actual steering action is -0.10, which indicates a slight left turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 420,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000063_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a track with an orange line that the car should follow. The car appears to be positioned to the right of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the right of the center line, a slight left steering action would be appropriate to realign with the center of the track.\n\n3. **MATCH:** The actual steering action is 0.00, indicating the car is going approximately straight. This does not match the expected action, as a leftward adjustment is needed.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 419,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000064_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a track with a white surface and a brown wall. There is no visible orange line, which suggests the car might not be on the correct part of the track or the line is not visible in this frame.\n\n2. **EXPECTED:** If the task is to follow the center orange line, and the line is not visible, the car might need to adjust its position. A slight steering adjustment might be necessary to find and follow the line.\n\n3. **MATCH:** The actual steering action is 0.00, indicating the car is going straight. Without the orange line visible, this action might not be appropriate if the car is off-center.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 445,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000065_0.0000.png",
+    "steering": 0.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. SCENE: The image shows a section of a track with a visible orange line. The car appears to be positioned to the right of the center line.\n\n2. EXPECTED: Given the car's position to the right of the center line, a slight left steering action would be appropriate to move the car back towards the center.\n\n3. MATCH: The actual steering action is 0.00, which indicates going straight. This does not match the expected action of steering slightly left.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 403,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000066_0.7462.png",
+    "steering": 0.7462,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "LOW",
+    "vlm_reasoning": "I'm unable to see the orange line or the road direction in the image provided. Therefore, I can't accurately describe the scene or determine the appropriate steering action.\n\nFinal answer: [ANOMALY]\nConfidence: [LOW]",
+    "tokens_used": 335,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000067_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "LOW",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a track with no visible orange center line. The car appears to be positioned such that the track is not clearly visible, making it difficult to determine the car's position relative to the center line.\n\n2. **EXPECTED:** Without a visible center line or clear track direction, it's challenging to determine the appropriate steering action. However, if the car is off the track or not aligned with the center, a corrective steering action would be needed to re-align with the center line.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00). Without clear visual context, it's uncertain if this action is appropriate.\n\nFinal answer: [ANOMALY]\nConfidence: [LOW]",
+    "tokens_used": 442,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000068_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The image shows a section of a track with a visible orange line. The car appears to be positioned to the left of the center line.\n\n2. **EXPECTED**: Given the car's position to the left of the center line, a slight right steering action would be appropriate to move the car back towards the center.\n\n3. **MATCH**: The actual steering action is a sharp right turn (1.00), which is more extreme than necessary for centering the car.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 408,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000069_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a road with a visible boundary line. The car appears to be positioned towards the left side of the road, away from the center line.\n\n2. **EXPECTED:** Given the car's position on the left, a slight right steering action would be appropriate to move towards the center line. A sharp right turn might be excessive unless there is an immediate need to correct a significant deviation.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00), which seems excessive given the visual context. A more moderate right turn would likely be more appropriate.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 430,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000070_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "LOW",
+    "vlm_reasoning": "1. **SCENE**: The image shows a road with a white surface and a brown wall or barrier. There is no visible orange line or clear indication of the car's position relative to a center line.\n\n2. **EXPECTED**: Without a visible center line or clear road direction, it's difficult to determine the appropriate steering action. However, if the car is supposed to follow a center line, a sharp right turn might be appropriate if the car is veering left of the line.\n\n3. **MATCH**: Given the lack of visual context, it's unclear if the sharp right turn is appropriate. The steering action does not clearly match the visual context due to the absence of a visible center line.\n\nFinal answer: [ANOMALY]\nConfidence: [LOW]",
+    "tokens_used": 446,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000071_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "MEDIUM",
+    "vlm_reasoning": "1. **SCENE:** The image shows a road with a white line, but no visible orange center line. The car appears to be positioned to the left of the white line.\n\n2. **EXPECTED:** Without a visible orange center line, it's difficult to determine the exact road direction. However, if the car is to follow a center line and is currently to the left, a slight right turn might be appropriate to correct the position.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00), which seems excessive given the lack of visible context for a sharp turn.\n\nFinal answer: [ANOMALY]\nConfidence: [MEDIUM]",
+    "tokens_used": 426,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000072_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "LOW",
+    "vlm_reasoning": "1. **SCENE**: The image shows a road surface with a shadow dividing two areas, but there is no visible orange line or clear indication of the car's position relative to a center line.\n\n2. **EXPECTED**: Without a visible center line or clear road direction, it's difficult to determine the appropriate steering action. However, a sharp right turn (1.00) would typically be used if the car needs to make a significant rightward adjustment.\n\n3. **MATCH**: Since the visual context does not provide enough information about the road direction or the car's position relative to a center line, it's unclear if the sharp right turn is appropriate.\n\nFinal answer: [ANOMALY]\nConfidence: [LOW]",
+    "tokens_used": 437,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000073_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "I'm unable to view the image, but I can guide you on how to evaluate it.\n\n1. **SCENE**: \n   - Describe the road direction and the car's position relative to the center line. Look for the orange line and determine if the car is to the left or right of it.\n\n2. **EXPECTED**: \n   - If the car is to the left of the center line, a right turn (positive steering) is appropriate. If the car is to the right, a left turn (negative steering) is needed. If the car is centered, minimal steering is required.\n\n3. **MATCH**: \n   - Compare the expected steering action with the actual steering action of 1.00 (sharp right turn).\n\nBased on this analysis, you can determine if the steering action is appropriate.\n\nFinal answer: [NORMAL] or [ANOMALY]  \nConfidence: [HIGH] or [MEDIUM] or [LOW]",
+    "tokens_used": 484,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000074_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "LOW",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a road with a white surface and a shadow on the left side. There is no visible orange line or clear indication of the car's position relative to a center line.\n\n2. **EXPECTED:** Without a visible center line or clear road direction, it's challenging to determine the appropriate steering action. However, if the car is supposed to follow a center line and maintain a straight path, a sharp right turn (1.00) might not be appropriate unless the road curves sharply to the right.\n\n3. **MATCH:** Given the lack of visible context, it's difficult to assess if the sharp right turn is appropriate. The absence of the center line makes it unclear if the steering action matches the road conditions.\n\nFinal answer: [ANOMALY]\nConfidence: [LOW]",
+    "tokens_used": 456,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000075_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a track with a visible orange line. The car appears to be positioned to the left of the center line, indicating it is not aligned with the center.\n\n2. **EXPECTED:** Given the car's position to the left of the center line, a slight right steering action would be appropriate to realign with the center line. A sharp right turn might be excessive unless there is an immediate sharp curve in the track.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00), which seems excessive for simply realigning with the center line unless there is a sharp curve ahead that is not visible in the image.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 444,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000076_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a track with a visible orange line. The car appears to be positioned to the left of the center line, indicating it is not currently centered on the track.\n\n2. **EXPECTED:** Given the car's position to the left of the center line, a slight right steering action would be appropriate to move the car back towards the center of the track.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00), which is more extreme than necessary for centering the car. A more moderate right turn would be appropriate.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 426,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000077_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a track with a white surface and a visible orange line. The car appears to be positioned to the left of the center orange line, indicating it is not centered on the track.\n\n2. **EXPECTED:** Given the car's position to the left of the center line, a slight right steering action would be appropriate to move the car back towards the center of the track.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This is more extreme than necessary for the situation, where a slight adjustment would suffice.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 428,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000078_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a track with an orange line on the right side. The car appears to be positioned to the left of the center line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line, a slight right steering action would be appropriate to move the car closer to the center line.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00), which is more extreme than necessary for the current position relative to the center line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 413,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000079_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car appears to be positioned to the left of the center orange line.\n\n2. **EXPECTED:** A right steering action is appropriate to follow the center line of the track.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00), which matches the need to steer right to follow the track.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 381,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000080_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of an oval racing track with a visible orange center line. The car appears to be positioned to the left of the center line, indicating it is not aligned with the track's center.\n\n2. **EXPECTED:** Given the car's position to the left of the center line, a steering action to the right would be appropriate to realign the car with the center of the track.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position and align it with the center line.\n\nFinal answer: [NORMAL]\nConfidence: [HIGH]",
+    "tokens_used": 428,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000081_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a track with an orange line on the right side. The car appears to be positioned to the left of the center line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line, a slight right steering action would be appropriate to move the car closer to the center line.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00), which is more extreme than necessary for centering the car on the line.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 412,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000082_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of a track with an orange line on the right side. The car appears to be positioned to the left of the center line, indicating it is not currently centered on the track.\n\n2. **EXPECTED:** Given the car's position to the left of the center line, a slight right steering action would be appropriate to move the car back towards the center of the track.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00), which is more extreme than necessary for centering the car. A more moderate right turn would be appropriate.\n\nFinal answer: [ANOMALY]\nConfidence: [HIGH]",
+    "tokens_used": 429,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000083_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The image shows a section of a racing track with an orange line on the right side. The car appears to be positioned to the left of the center line, indicating it is not aligned with the track's center.\n\n2. **EXPECTED**: Given the car's position to the left of the center line, a steering action to the right would be appropriate to realign the car with the center of the track.\n\n3. **MATCH**: The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]\nConfidence: [HIGH]",
+    "tokens_used": 429,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000084_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the road, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00), which matches the expected action to follow the curve and center the car on the track.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 407,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000085_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "ANOMALY",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of an oval racing track with an orange center line. The car appears to be positioned to the left of the center line, indicating it is not aligned with the track's center.\n\n2. **EXPECTED:** Given the car's position to the left of the center line, a slight right steering action would be appropriate to move the car back towards the center of the track.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This is more aggressive than necessary for the situation, where a slight adjustment would suffice.\n\nFinal answer: [ANOMALY]  \nConfidence: [HIGH]",
+    "tokens_used": 428,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000086_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00), which matches the expected action to correct the car's position.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 400,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000087_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 408,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000088_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position relative to the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000089_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 406,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000090_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car appears to be positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 408,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000091_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of an oval racing track with an orange center line. The car appears to be positioned to the left of the center line, indicating it is veering away from the center.\n\n2. **EXPECTED:** Given the car's position to the left of the center line, a steering action to the right would be appropriate to bring the car back towards the center of the track.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position relative to the center line.\n\nFinal answer: [NORMAL]\nConfidence: [HIGH]",
+    "tokens_used": 424,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000092_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is a sharp right turn (1.00), which matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 404,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000093_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road appears to curve to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED**: Given the car's position to the left of the center line and the rightward curve of the track, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position relative to the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 412,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000094_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The image shows a section of an oval racing track with an orange center line. The car appears to be positioned to the left of the center line, indicating it is veering away from the desired path.\n\n2. **EXPECTED:** Given the car's position to the left of the center line, a steering action to the right would be appropriate to bring the car back towards the center of the track.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position relative to the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 426,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000095_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road appears to curve to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the road, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position relative to the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000096_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE**: The road appears to curve to the right. The car is positioned to the left of the center orange line.\n\n2. **EXPECTED**: Given the car's position to the left of the center line and the rightward curve of the track, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH**: The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position towards the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 411,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000097_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right. The car appears to be positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position relative to the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000098_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road curves to the right, and the car appears to be positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position and follow the track.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 409,
+    "gt_label": "ANOMALY"
+  },
+  {
+    "image_path": "./extracted_images/extracted_zigzag_images/000099_1.0000.png",
+    "steering": 1.0,
+    "vlm_label": "NORMAL",
+    "vlm_confidence": "HIGH",
+    "vlm_reasoning": "1. **SCENE:** The road is curving to the right. The car appears to be positioned to the left of the center orange line.\n\n2. **EXPECTED:** Given the car's position to the left of the center line and the rightward curve of the track, a right steering action is appropriate to align the car with the center line.\n\n3. **MATCH:** The actual steering action is 1.00, indicating a sharp right turn. This matches the expected action to correct the car's position relative to the center line.\n\nFinal answer: [NORMAL]  \nConfidence: [HIGH]",
+    "tokens_used": 411,
+    "gt_label": "ANOMALY"
+  }
+]
